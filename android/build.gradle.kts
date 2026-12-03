@@ -60,7 +60,7 @@ android {
 dependencies {
     // UniFFI Kotlin bindings load native code via JNA at runtime.
     // Pinned to ^5.14 (matches what UniFFI 0.31 generates against).
-    implementation("net.java.dev.jna:jna:5.14.0@aar")
+    implementation("net.java.dev.jna:jna:5.19.1@aar")
 
     // Kotlin standard library — explicit pin to match the kotlin plugin
     // version above; otherwise AGP picks an older transitive.

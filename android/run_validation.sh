@@ -47,7 +47,7 @@ fi
 # ── 3. Download JNA + org.json from Maven ────────────────────────────────
 # JNA is the UniFFI Kotlin runtime; org.json gives the test a JSON parser
 # without pulling in jackson/kotlinx-serialization.
-JNA_VER="5.14.0"
+JNA_VER="5.19.1"
 JSON_VER="20240303"
 JNA_JAR="${SCRATCH}/jna-${JNA_VER}.jar"
 JSON_JAR="${SCRATCH}/json-${JSON_VER}.jar"

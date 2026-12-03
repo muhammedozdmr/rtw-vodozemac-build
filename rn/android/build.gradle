@@ -78,7 +78,9 @@ dependencies {
 
     // JNA — the UniFFI Kotlin bindings (src/main/java/.../vodozemac.kt)
     // call `Native.register(...)` on it to load the .so at runtime.
-    implementation "net.java.dev.jna:jna:5.14.0@aar"
+    // rtw: 5.14.0's libjnidispatch.so cannot be loaded on devices with
+    // 16 KB memory pages (RELRO ends at 8 KB inside a LOAD segment).
+    implementation "net.java.dev.jna:jna:5.19.1@aar"
 
     // Note: the UniFFI Rust crate is shipped inline rather than as a
     // separate AAR. The Kotlin bindings live in
